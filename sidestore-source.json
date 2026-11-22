@@ -48,6 +48,15 @@
       },
       "versions": [
         {
+          "version": "12.2.1",
+          "buildVersion": "1248",
+          "date": "2026-11-22",
+          "localizedDescription": "Aura 12.2.1. The release notes say what is new.",
+          "downloadURL": "https://github.com/gdorgian/aura/releases/download/v12.2.1/Noop-Aura-iOS-unsigned-v12.2.1-aura.1248.ipa",
+          "size": 366195926,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "12.2.0",
           "buildVersion": "1247",
           "date": "2026-11-16",
@@ -111,11 +120,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "12.2.0",
-      "versionDate": "2026-11-16",
-      "versionDescription": "Aura 12.2.0. The release notes say what is new.",
-      "downloadURL": "https://github.com/gdorgian/aura/releases/download/v12.2.0/Noop-Aura-iOS-unsigned-v12.2.0-aura.1247.ipa",
-      "size": 365075392
+      "version": "12.2.1",
+      "versionDate": "2026-11-22",
+      "versionDescription": "Aura 12.2.1. The release notes say what is new.",
+      "downloadURL": "https://github.com/gdorgian/aura/releases/download/v12.2.1/Noop-Aura-iOS-unsigned-v12.2.1-aura.1248.ipa",
+      "size": 366195926
     }
   ],
   "news": []
