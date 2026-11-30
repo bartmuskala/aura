@@ -37,8 +37,8 @@
           "NSBluetoothAlwaysUsageDescription": "Noop connects directly to your WHOOP strap to read heart rate, R-R intervals, battery and sensor data on your iPhone. Sharing occurs only through an export, backup, Apple Health write or Svea provider you explicitly enable.",
           "NSCameraUsageDescription": "Aura opens the camera only when you choose to: to scan a food's barcode or label, or to put today's numbers on a photo. Pictures stay on your iPhone unless you share them.",
           "NSHealthClinicalHealthRecordsShareUsageDescription": "Noop does not read clinical health records. This appears only because the certificate used to sign Noop grants that capability.",
-          "NSHealthShareUsageDescription": "Noop reads the Apple Health data types you approve to compute recovery, effort and sleep. They stay local unless you explicitly export, back up or consent to share a category with a configured Svea provider.",
-          "NSHealthUpdateUsageDescription": "Noop writes the metrics it computes from your strap back into Apple Health, on-device and only when you allow it.",
+          "NSHealthShareUsageDescription": "Aura reads the Apple Health data types you approve to compute recovery, effort and sleep. They stay local unless you explicitly export, back up or consent to share a category with a configured Svea provider.",
+          "NSHealthUpdateUsageDescription": "Aura writes the metrics it computes from your strap, your weigh-ins and the drinks you log back into Apple Health, on-device and only when you allow it.",
           "NSLocationWhenInUseUsageDescription": "Noop records your route during an outdoor workout to show distance, pace and a map, including while the screen is off. The route is stored locally unless you export or back up the activity.",
           "NSMicrophoneUsageDescription": "Noop uses the microphone only when you ask Svea a question by voice. Audio is transcribed on your iPhone; only the resulting text can be sent to the provider you configured.",
           "NSMotionUsageDescription": "Noop reads your iPhone's step count and barometer during a workout, for its steps and the height climbed, and shows them in the activity summary. It stays local unless you export or back up the activity.",
@@ -47,6 +47,15 @@
         }
       },
       "versions": [
+        {
+          "version": "12.2.2",
+          "buildVersion": "1249",
+          "date": "2026-11-30",
+          "localizedDescription": "Aura 12.2.2. The release notes say what is new.",
+          "downloadURL": "https://github.com/gdorgian/aura/releases/download/v12.2.2/Noop-Aura-iOS-unsigned-v12.2.2-aura.1249.ipa",
+          "size": 849712155,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "12.2.1",
           "buildVersion": "1248",
@@ -120,11 +129,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "12.2.1",
-      "versionDate": "2026-11-22",
-      "versionDescription": "Aura 12.2.1. The release notes say what is new.",
-      "downloadURL": "https://github.com/gdorgian/aura/releases/download/v12.2.1/Noop-Aura-iOS-unsigned-v12.2.1-aura.1248.ipa",
-      "size": 366195926
+      "version": "12.2.2",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Aura 12.2.2. The release notes say what is new.",
+      "downloadURL": "https://github.com/gdorgian/aura/releases/download/v12.2.2/Noop-Aura-iOS-unsigned-v12.2.2-aura.1249.ipa",
+      "size": 849712155
     }
   ],
   "news": []
