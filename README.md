@@ -7,24 +7,32 @@ Aura is a free health app for iPhone that helps you sleep better, recover smarte
 Everything is worked out on your phone and stays there. No account, no subscription, no cloud.
 
 <p align="center">
-  <img src="images/1.jpg" width="32%" alt="A calmer Today">
-  <img src="images/2.jpg" width="32%" alt="Biscuit, your companion">
-  <img src="images/3.jpg" width="32%" alt="Log anything">
+  <img src="images/1.jpg" width="32%" alt="Today, with Svea's note on top">
+  <img src="images/2.jpg" width="32%" alt="The new Svea">
+  <img src="images/3.jpg" width="32%" alt="Your body age in 20 years">
 </p>
 <p align="center">
-  <img src="images/4.jpg" width="32%" alt="Timeline and Journal">
-  <img src="images/5.jpg" width="32%" alt="Goals and streaks">
-  <img src="images/6.jpg" width="32%" alt="Your body age">
+  <img src="images/4.jpg" width="32%" alt="Your blood test, read as one">
+  <img src="images/5.jpg" width="32%" alt="Over 4,000 exercises">
+  <img src="images/6.jpg" width="32%" alt="Fitbit Air, early">
+</p>
+<p align="center">
+  <img src="images/7.jpg" width="32%" alt="Your supplements on a shelf">
+  <img src="images/8.jpg" width="32%" alt="A smart alarm">
+  <img src="images/9.jpg" width="32%" alt="Your rings, your style">
 </p>
 
+- **Today:** your orb, your night and your day, with your supplements and your next alarm.
 - **Sleep and recovery:** how well you rested, and what it means for today.
-- **Your body age:** what adds years, and what takes them off.
-- **Training:** sessions, routines, routes and your progress, with Strava and Hevy.
+- **Your body age:** what adds years, what takes them off, and where you'll be in 20 years.
+- **Training:** sessions, routines and routes, over 4,000 exercises with videos, and Strava and Hevy built in.
+- **Labs:** a whole blood test from photos or a PDF, with out-of-range results first.
 - **Log anything:** type it the way you'd say it. Aura sorts it out on your phone.
-- **Your journey:** goals, streaks, bloodwork, weight and a daily journal.
-- **Biscuit:** an optional AI companion that reads your own data.
+- **Svea:** an optional AI companion that reads your own data. Like texting a friend.
 
-Aura reads heart-rate straps and smart scales, and brings in your history from other apps and devices. Every release goes further.
+Every feature, with pictures: **[gdorgian.github.io/aura](https://gdorgian.github.io/aura/#everything)**
+
+Aura reads heart-rate straps, Fitbit Air (early) and smart scales, and brings in your history from other apps and devices. Every release goes further.
 
 ## FAQ
 
@@ -32,16 +40,16 @@ Aura reads heart-rate straps and smart scales, and brings in your history from o
 Aura reads WHOOP 4.0, 5.0 and MG straps directly over Bluetooth, with no WHOOP membership or subscription. It never logs in to a WHOOP account or a WHOOP server.
 
 **Which devices work?**
-WHOOP 4.0, 5.0 and MG straps, 38 Bluetooth smart scales, and Apple Health. Aura also brings in your history from Strava, Hevy and other apps.
+WHOOP 4.0, 5.0 and MG straps, Fitbit Air (early), 38 Bluetooth smart scales, and Apple Health. Aura also brings in your history from Strava, Hevy and other apps.
 
 **What does it track?**
-Sleep stages and sleep score, recovery, HRV, resting heart rate, strain, workouts, SpO₂, skin temperature, body age, weight and bloodwork.
+Sleep stages and sleep score, recovery, HRV, resting heart rate, strain, workouts, SpO₂, skin temperature, body age, weight, bloodwork, food and water.
 
 **Is it free? Is it on the App Store?**
 Free, with no ads and no account. It isn't on the App Store: you install the IPA with SideStore, AltStore or Sideloadly.
 
 **Does my data leave my phone?**
-Your health data is worked out and kept on your iPhone. Apple Health, Strava, Hevy and the optional Biscuit AI get data only if you turn them on.
+Your health data is worked out and kept on your iPhone. Apple Health, Strava, Hevy and the optional Svea AI get data only if you turn them on.
 
 **[Download Aura](https://github.com/gdorgian/aura/releases/latest)**: install the IPA with your usual sideloading tool. Updates arrive inside the app from then on.
 
