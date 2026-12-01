@@ -50,7 +50,13 @@ jobs:
       - name: Build APKs
         # Full = the real app (starts empty, pair a strap). Demo = 120 days of synthetic data.
         # -PstagingRelease lets the release build use the debug key (installs as ...aura.staging).
-        run: ./gradlew --no-daemon assembleFullDebug assembleFullRelease assembleDemoRelease -PstagingRelease
+        # One variant per Gradle call: compiling all three at once ran the Kotlin compiler out of
+        # heap on the hosted runner (run 46719878256), as they share one Kotlin daemon. Gradle and
+        # the Kotlin daemon stay warm between calls, so this costs little extra time.
+        run: |
+          ./gradlew assembleFullRelease -PstagingRelease
+          ./gradlew assembleFullDebug
+          ./gradlew assembleDemoRelease -PstagingRelease
 
       - name: Collect APKs
         id: apk
