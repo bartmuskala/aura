@@ -1,0 +1,12 @@
+# Android (Gradle / Studio)
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+android/keystore.properties
+android/.idea/
+android/*.iml
+android/app/release/
+*.jks

@@ -53,6 +53,14 @@ Your health data is worked out and kept on your iPhone. Apple Health, Strava, He
 
 **[Download Aura](https://github.com/gdorgian/aura/releases/latest)**: install the IPA with your usual sideloading tool. Updates arrive inside the app from then on.
 
+## Android (this fork)
+
+`android/` holds an Android build of Aura: the Kotlin / Jetpack Compose app from [NOOP](https://github.com/bartmuskala/noop) (`android/`), rebranded as Aura (name, icon, app id `io.github.bartmuskala.aura`). It reads WHOOP 4.0 and 5.0/MG straps over Bluetooth and keeps everything on the phone. It is not a port of the iOS Aura features (Svea, Labs, body age, the exercise library and so on): the iOS source isn't published.
+
+- **Download:** every push that touches `android/` runs the *Android build* workflow; the APKs are in the run's Artifacts. Run it by hand with *Publish to a release* ticked to put them on the `android-latest` prerelease.
+- **Build it yourself:** JDK 17 and the Android SDK (API 35), then `cd android && ./gradlew assembleFullDebug`. See [android/README.md](android/README.md).
+- `Aura-android-demo` comes with 120 days of synthetic data, so you can look around without a strap.
+
 Questions and bug reports: [Issues](https://github.com/gdorgian/aura/issues).
 
 <sub>Aura is not a medical device. Unofficial: not made by or affiliated with WHOOP, Inc. Built on [NOOP](https://github.com/ryanbr/noop). See [LICENSE](LICENSE) and [NOTICE](NOTICE).</sub>

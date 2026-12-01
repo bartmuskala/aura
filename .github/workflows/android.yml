@@ -1,0 +1,81 @@
+# Builds the Aura Android APKs and uploads them as workflow artifacts.
+#
+# No secrets and no release keystore: the APKs are signed with the debug key checked in at
+# android/fork-debug.keystore, so they install fine but can't be published to Play. Download them
+# from the run's "Artifacts" section. Run "Publish to a release" by hand to also attach them to a
+# rolling `android-latest` prerelease.
+name: Android build
+
+on:
+  push:
+    branches: ['**']
+    paths:
+      - 'android/**'
+      - '.github/workflows/android.yml'
+  pull_request:
+    paths:
+      - 'android/**'
+      - '.github/workflows/android.yml'
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Publish to a release (android-latest)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/wrapper-validation@v5
+      - uses: gradle/actions/setup-gradle@v5
+
+      - name: Build APKs
+        # Full = the real app (starts empty, pair a strap). Demo = 120 days of synthetic data.
+        # -PstagingRelease lets the release build use the debug key (installs as ...aura.staging).
+        run: ./gradlew --no-daemon assembleFullDebug assembleFullRelease assembleDemoRelease -PstagingRelease
+
+      - name: Collect APKs
+        id: apk
+        run: |
+          VER=$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')
+          mkdir -p out
+          cp app/build/outputs/apk/full/release/*.apk "out/Aura-android-v${VER}.apk"
+          cp app/build/outputs/apk/full/debug/*.apk   "out/Aura-android-debug-v${VER}.apk"
+          cp app/build/outputs/apk/demo/release/*.apk "out/Aura-android-demo-v${VER}.apk"
+          ls -la out
+          echo "ver=$VER" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Aura-android-v${{ steps.apk.outputs.ver }}
+          path: android/out/*.apk
+          if-no-files-found: error
+
+      - name: Publish to android-latest
+        if: github.event_name == 'workflow_dispatch' && inputs.release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete android-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
+          gh release create android-latest out/*.apk --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" --prerelease \
+            --title "Aura for Android ${{ steps.apk.outputs.ver }} (testing)" \
+            --notes "Debug-key signed Android build of Aura, from ${GITHUB_SHA:0:7}. Install Aura-android-v*.apk; the demo APK has synthetic data for trying it without a strap."
